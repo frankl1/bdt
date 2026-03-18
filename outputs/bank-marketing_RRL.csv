@@ -1,0 +1,6 @@
+,expression,length,tp,fp,precision,recall,f1,class
+0,balance > -122.5 AND balance <= 2606.09 AND marital = married AND campaign <= 4.99 AND poutcome = success AND previous > 0,6,404,205,0.6633825944170771,0.07638494989601059,0.1369955917260088,yes
+1,balance <= 7016.69 AND balance > 1757.2 AND marital = married AND contact = telephone AND day_of_week <= 26.99 AND day_of_week > 6 AND previous <= 4.99,7,218,55,0.7985347985347986,0.005460648264115024,0.010847120288593108,no
+2,age > 36 AND balance <= 7016.69 AND marital = married AND campaign <= 4.99 AND pdays <= 103.99 AND poutcome = success,6,159,72,0.6883116883116883,0.030062393647192286,0.057608695652173914,yes
+3,age <= 59.99 AND age > 36 AND balance > -122.5 AND campaign <= 6.99 AND day_of_week > 22 AND pdays > 304 AND previous > 0,7,33,26,0.559322033898305,0.006239364719228588,0.012341062079281975,yes
+4,age > 28 AND balance > -669.1 AND balance <= 5813.06 AND campaign <= 5.99 AND pdays > 304 AND previous > 0 AND previous <= 5.99,7,1500,252,0.8561643835616438,0.03757326787235109,0.07198733022987956,no
